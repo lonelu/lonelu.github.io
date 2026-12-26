@@ -81,3 +81,41 @@
     letter-spacing: 0.04em;
   }
 }
+
+.values {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.values p {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.values h3 {
+  margin: 34px 0 12px;
+  letter-spacing: .01em;
+  font-size: clamp(1.23rem,3vw,1.45rem);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.values h3 span {
+  font-size: .88em;
+  color: #3277a8;
+  margin-right: .5em;
+  font-variant-numeric: tabular-nums;
+}
+
+.values h3 small {
+  font-size: .7em;
+  color: #536879;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@media (max-width: 540px) {
+  .values h3 {
+    margin-top: 26px;
+  }
+}
